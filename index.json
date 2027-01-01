@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "bando",
+  "kind": "ar-game",
+  "name": "BANDO",
+  "releases": [
+    {
+      "version": "2.0.0",
+      "tag": "v2.0.0",
+      "commit": "536dd1a39d2b0d89446e5d566f2718a4af683318",
+      "zip": "v2.0.0/fpvos-mod.zip",
+      "sha256": "2900098e41bfc5bb5c70434dce00339e40d9b9fbfba1044e0c11abad758cc6c3",
+      "size": 126012,
+      "api": "2.0",
+      "engine": "luau",
+      "devices": [
+        "soc:rk3568"
+      ],
+      "socs": [
+        "rk3568"
+      ],
+      "date": "2027-01-01"
+    }
+  ]
+}
